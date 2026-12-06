@@ -216,7 +216,8 @@ if st.button("✨ Рассчитать через ИИ", type="primary", use_con
                 st.code(f"{type(exc).__name__}: {exc}")
 
 st.divider()
-with st.expander("📏 Перевести размер между масштабами (точный расчёт Python)"):
+with st.container(border=True):
+    st.subheader("📏 Перевести размер между масштабами")
     st.caption("Здесь вводится именно размер НА ЧЕРТЕЖЕ, а не реальная длина объекта.")
     drawing_mm = st.number_input("Размер на исходном чертеже, мм", min_value=0.01, value=75.0, step=1.0)
     col_old, col_new = st.columns(2)
